@@ -2,8 +2,8 @@
 %global srcname voluptuous
 
 Name: python-%{srcname}
-Version: 0.12.1
-Release: 2%{?dist}
+Version: 0.12.2
+Release: 1%{?dist}
 Summary: A Python data validation library
 License: BSD
 URL: http://github.com/alecthomas/voluptuous
@@ -43,6 +43,16 @@ primarily intended for validating data coming into Python as JSON, YAML, etc.
 %{python3_sitelib}/%{srcname}-%{version}-*.egg-info
 
 %changelog
+* Wed Oct 06 2021 Sergio Pascual <sergiopr@fedoraproject.org> - 0.12.2-1
+- New upstream source (0.12.2)
+
+* Tue Jul 27 2021 Fedora Release Engineering <releng@fedoraproject.org> - 0.12.1-4
+- Second attempt - Rebuilt for
+  https://fedoraproject.org/wiki/Fedora_35_Mass_Rebuild
+
+* Fri Jun 04 2021 Python Maint <python-maint@redhat.com> - 0.12.1-3
+- Rebuilt for Python 3.10
+
 * Wed Jan 27 2021 Fedora Release Engineering <releng@fedoraproject.org> - 0.12.1-2
 - Rebuilt for https://fedoraproject.org/wiki/Fedora_34_Mass_Rebuild
 
